@@ -1,6 +1,9 @@
+import "bootstrap/dist/css/bootstrap.min.css"
+
 import React, { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
 import MyComponent from "./MyComponent"
+import TestNavbar from "./TestNavbar"
 
 const rootElement = document.getElementById("root")
 
@@ -15,3 +18,5 @@ root.render(
     <MyComponent />
   </StrictMode>
 )
+
+// import "./App"
